@@ -50,7 +50,7 @@ The 2-of-3 model: which chains participate, what operations require consensus.
 ```bash
 GET /api/trinity-protocol/consensus/proofs/:operationId
 ```
-Verify consensus proofs for any operation — shows per-chain verification status.
+Verify consensus proofs for any operation shows per-chain verification status.
 
 ### Mathematical Defense Layer
 ```bash
@@ -58,14 +58,14 @@ GET /api/trinity-protocol/security/mdl
 ```
 All 8 cryptographic defense layers:
 
-1. **Zero-Knowledge Proofs** — Groth16 ZK-SNARKs
-2. **Formal Verification** — Lean 4 (184 theorems, 0 sorry placeholders)
-3. **MPC Key Management** — Shamir Secret Sharing + CRYSTALS-Kyber
-4. **VDF Time-Locks** — Wesolowski VDF
+1. **Zero-Knowledge Proofs** Groth16 ZK-SNARKs
+2. **Formal Verification** Lean 4 (184 theorems, 0 sorry placeholders)
+3. **MPC Key Management** Shamir Secret Sharing + CRYSTALS-Kyber
+4. **VDF Time-Locks** Wesolowski VDF
 5. **AI + Cryptographic Governance** — ML Anomaly Detection
 6. **Quantum-Resistant Cryptography** — ML-KEM-1024 + CRYSTALS-Dilithium-5
-7. **Trinity Protocol Consensus** — 2-of-3 Multi-Chain
-8. **Trinity Shield TEE** — Intel SGX / AMD SEV
+7. **Trinity Protocol Consensus** 2 of 3 Multi-Chain
+8. **Trinity Shield TEE** Intel SGX / AMD SEV
 
 ### Formal Proofs
 ```bash
@@ -85,12 +85,12 @@ GET /api/trinity-protocol/profile
 
 ## Key Features
 
-- **Trustless HTLC Atomic Swaps** — Cross-chain swaps with 2-of-3 validator consensus
-- **Dual Vault Architecture** — ChronosVault.sol + ChronosVaultOptimized.sol (ERC-4626)
-- **Quantum Resistance** — ML-KEM-1024 and CRYSTALS-Dilithium-5
-- **Hardware TEE** — Trinity Shield with Intel SGX / AMD SEV remote attestation
-- **Formal Verification** — 100% completion, zero sorry placeholders
-- **AI Agent** — TrinityProtocolAgent on MoltBook with autonomous posting
+- **Trustless HTLC Atomic Swaps**  Cross-chain swaps with 2 of 3 validator consensus
+- **Dual Vault Architecture** ChronosVault.sol + ChronosVaultOptimized.sol (ERC-4626)
+- **Quantum Resistance** ML-KEM-1024 and CRYSTALS-Dilithium-5
+- **Hardware TEE** Trinity Shield with Intel SGX / AMD SEV remote attestation
+- **Formal Verification** 100% completion, zero sorry placeholders
+- **AI Agent** TrinityProtocolAgent on MoltBook with autonomous posting
 
 ## OpenClaw Installation
 
@@ -108,12 +108,12 @@ openclaw install trinity_protocol
 
 ## License
 
-MIT License — See [LICENSE](LICENSE) for details.
+MIT License See [LICENSE](LICENSE) for details.
 
 ---
 
 <div align="center">
 
-**Trinity Protocol™** — Securing DeFi with mathematical certainty.
+**Trinity Protocol™** Securing DeFi with mathematical certainty.
 
 </div>
