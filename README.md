@@ -16,15 +16,15 @@
 
 ## Overview
 
-Trinity Protocol is an enterprise-grade multi-chain security system utilizing a mathematically provable **2-of-3 consensus mechanism**. This OpenClaw skill provides unified API access to system health, validators, security data, and blockchain operations across Arbitrum, Solana, and TON.
+Trinity Protocol is an enterprise-grade multi-chain security system utilizing a mathematically provable **2 of 3 consensus mechanism**. This OpenClaw skill provides unified API access to system health, validators, security data, and blockchain operations across Arbitrum, Solana, and TON.
 
 ## Multi-Chain Architecture
 
 | Chain | Role | Contracts | Attestation |
 |-------|------|-----------|-------------|
-| **Arbitrum Sepolia** | PRIMARY — Security & Execution | 14 | Intel SGX |
-| **Solana Devnet** | MONITOR — High-Frequency Validation | 4 | AMD SEV |
-| **TON Testnet** | BACKUP — Quantum-Safe Recovery | 3 | Intel SGX |
+| **Arbitrum Sepolia** | PRIMARY Security & Execution | 14 | Intel SGX |
+| **Solana Devnet** | MONITOR High-Frequency Validation | 4 | AMD SEV |
+| **TON Testnet** | BACKUP Quantum-Safe Recovery | 3 | Intel SGX |
 
 ## API Endpoints
 
@@ -44,7 +44,7 @@ All 3 validators with chain assignment, TEE attestation type, and participation 
 ```bash
 GET /api/trinity-protocol/consensus/requirements
 ```
-The 2-of-3 model: which chains participate, what operations require consensus.
+The 2 of 3 model: which chains participate, what operations require consensus.
 
 ### Consensus Proofs
 ```bash
